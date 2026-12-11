@@ -1,6 +1,7 @@
 ---
 title: 'A post of Markdown elements'
 description: 'This post is for testing and listing a number of different markdown elements'
+repository: https://example.com
 draft: true
 tags: ["markdown", "elements"]
 ---

@@ -24,6 +24,7 @@ const projects = defineCollection({
   schema: z.object({
     title: z.string().max(30),
     description: z.string().max(100),
+    repository: z.url(),
     tags: z.array(z.string()).max(5),
     draft: z.boolean().default(false),
   }),

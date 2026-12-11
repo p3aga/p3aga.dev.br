@@ -1,6 +1,7 @@
 ---
 title: 'A post of Callout elements'
 description: 'This post is for testing and listing a number of different callout elements'
+repository: https://example.com
 draft: true
 tags: ["callout", "elements"]
 ---
