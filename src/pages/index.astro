@@ -17,9 +17,9 @@ const recentPosts = (await getOrderedBlogPosts()).slice(0, 5);
   description={entry.data.description}
   >
   <article class="prose">
-    <div class="mb-8">
+    <div class="flex flex-col">
       <h1 class="text-2xl mb-0">{entry.data.title}</h1>
-      <span class="text-sm opacity-70">{entry.data.description}</span>
+      <span class="text-sm font-sans opacity-70">{entry.data.description}</span>
     </div>
     <Content />
   </article>
